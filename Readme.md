@@ -17,7 +17,7 @@
 - 🌐 I build full-stack apps with real-time updates and online payments
 - 🤖 I design and program autonomous robots
 - 🧠 Solved **200+ DSA problems** on LeetCode
-
+<img src="./snow-strip.svg" width="100%" alt="" />
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -36,6 +36,7 @@
 
 </div>
 
+<img src="./snow-strip.svg" width="100%" alt="" />
 ## 🚀 Featured Projects
 
 | Project | What it does | Stack |
@@ -45,6 +46,7 @@
 | [**Archery**](https://github.com/rahim82/Archery) | A JavaScript project | JavaScript |
 | [**TicTacToe**](https://github.com/rahim82/TicTacToe) | The classic game | JavaScript |
 
+<img src="./snow-strip.svg" width="100%" alt="" />
 ## 🏆 Achievements
 
 - 🥈 **1st Runner-Up**, Maze Runner (RoboRush 2025): autonomous maze solver with an 8-sensor IR array and PID control
