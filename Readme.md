@@ -1,124 +1,65 @@
- 
 <div align="center">
 
-# Hey, I'm Rahimuddin 👋
+<img src="./snow.svg" width="100%" alt="Md Rahimuddin, Full-Stack Developer and Robotics Builder" />
 
-### Aspiring Software Engineer | CSE Student | Developer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Development;200%2B+DSA+Problems+on+LeetCode;Autonomous+Robots+%2B+Embedded+C" alt="Typing animation" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Passionate+about+Problem+Solving;C%2B%2B+%7C+DSA+Enthusiast;Full+Stack+Web+Development;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-rahim82-181717?style=for-the-badge&logo=github)](https://github.com/rahim82)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode)](YOUR_LEETCODE_URL)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahimuddinmd086@gmail.com)
 
 </div>
 
----
-
 ## 👨‍💻 About Me
 
-- 🎓 CSE student at **Heritage Institute of Technology**.
-- 💻 Aspiring Software Engineer passionate about building real-world applications.
-- 🚀 Currently strengthening my **C++ and Data Structures & Algorithms**.
-- 🌐 Exploring Web Development and modern technologies.
-- 🧠 Interested in problem-solving, software development and building useful products.
-- ⚡ Believe in learning by building and improving every day.
-
----
+- 🎓 B.Tech CSE at **Heritage Institute of Technology, Kolkata** (2024–2028), CGPA **9.18**
+- 💼 AI & Web Development Intern at **InAmigos Foundation** (July 2026)
+- 🌐 I build full-stack apps with real-time updates and online payments
+- 🤖 I design and program autonomous robots
+- 🧠 Solved **200+ DSA problems** on LeetCode
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-### Programming Languages
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,js" alt="C, C++, JavaScript" />
 
-<img src="https://skillicons.dev/icons?i=cpp,python,js" />
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css" alt="React, Next.js, Tailwind, Vite, HTML, CSS" />
 
-### Web Development
+**Backend & Database**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Node.js, Express, MongoDB, MySQL" />
 
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs" />
-
-### Tools & Technologies
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" />
+**Tools & Hardware** (plus ESP32)<br/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,arduino" alt="Git, GitHub, Linux, Arduino" />
 
 </div>
-
----
 
 ## 🚀 Featured Projects
 
-### 1. SmartTailor
-A tailoring-related project focused on bringing digital solutions to traditional tailoring workflows.
+| Project | What it does | Stack |
+|---|---|---|
+| [**SmartTailor**](https://github.com/rahim82/SmartTailor) | Custom tailoring orders with body measurements and live status | React, Node.js, MongoDB, Socket.io, Razorpay |
+| [**QrDineFlow**](https://github.com/rahim82/QrDineFlow) | Contactless QR ordering with role-based access | React, Express, MongoDB, JWT, Socket.io |
+| [**Archery**](https://github.com/rahim82/Archery) | A JavaScript project | JavaScript |
+| [**TicTacToe**](https://github.com/rahim82/TicTacToe) | The classic game | JavaScript |
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/rahim82/SmartTailor)
+## 🏆 Achievements
 
-### 2. QrDineFlow
-A QR-based dining project exploring digital restaurant experiences.
+- 🥈 **1st Runner-Up**, Maze Runner (RoboRush 2025): autonomous maze solver with an 8-sensor IR array and PID control
+- 🥉 **2nd Runner-Up**, RoboDangal (Dakshh 2026): ESP32 sumo bot with WiFi and autonomous modes
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/rahim82/QrDineFlow)
-
-### 3. TruthLens
-A project focused on exploring technology-driven information analysis.
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/rahim82/TruthLens)
-
-### 4. Archery
-A JavaScript-based project.
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/rahim82/Archery)
-
-### 5. TicTacToe
-A classic Tic-Tac-Toe game built using JavaScript.
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/rahim82/TicTacToe)
-
----
-
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rahim82&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rahim82&theme=tokyonight" width="100%" alt="Profile summary" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahim82&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=rahim82&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<br/><br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahim82&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
 
-<img src="https://streak-stats.demolab.com?user=rahim82&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahim82&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/rahim82">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<!-- Add your LinkedIn and portfolio links here -->
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 "Code. Learn. Build. Repeat."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00F7FF&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=00F7FF&height=100&section=footer" width="100%" alt="" />
 
 </div>
