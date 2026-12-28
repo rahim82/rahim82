@@ -50,16 +50,4 @@
 - 🥈 **1st Runner-Up**, Maze Runner (RoboRush 2025): autonomous maze solver with an 8-sensor IR array and PID control
 - 🥉 **2nd Runner-Up**, RoboDangal (Dakshh 2026): ESP32 sumo bot with WiFi and autonomous modes
 
-## 📊 GitHub Activity
 
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rahim82&theme=tokyonight" width="100%" alt="Profile summary" />
-
-<img src="https://streak-stats.demolab.com?user=rahim82&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahim82&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00F7FF&height=100&section=footer" width="100%" alt="" />
-
-</div>
