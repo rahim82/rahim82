@@ -9,7 +9,7 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahimuddinmd086@gmail.com)
 
 </div>
-
+<img src="./snow-strip.svg" width="100%" alt="" />
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech CSE at **Heritage Institute of Technology, Kolkata** (2024–2028), CGPA **9.18**
